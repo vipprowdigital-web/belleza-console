@@ -20,6 +20,11 @@ import { store } from "~/redux/store";
 import { Toaster } from "~/components/ui/sonner";
 // import { ModeToggle } from "~/components/mode-toggle";
 
+export const meta: Route.MetaFunction = () => [
+  { title: "Belleza Admin Console" },
+  { name: "description", content: "Belleza Beauty School" },
+];
+
 export const links: Route.LinksFunction = () => [
   { rel: "icon", type: "image/svg+xml", href: "/icon.svg" },
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
